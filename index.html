@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF Fishing Hub</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #001f3f, #0074D9);
+        color: white;
+        text-align: center;
+    }
+
+    header {
+        padding: 20px;
+        background: rgba(0,0,0,0.5);
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    nav {
+        margin: 15px 0;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #FFD700;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .btn {
+        background: #FFD700;
+        color: black;
+        padding: 12px 25px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 5px;
+        margin-top: 15px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: white;
+    }
+
+    .section {
+        padding: 40px 20px;
+        background: rgba(0,0,0,0.4);
+        margin: 20px;
+        border-radius: 10px;
+    }
+
+    .fish-card {
+        background: rgba(255,255,255,0.1);
+        padding: 15px;
+        margin: 10px;
+        border-radius: 8px;
+        display: inline-block;
+        width: 200px;
+    }
+
+    footer {
+        padding: 15px;
+        background: rgba(0,0,0,0.6);
+        margin-top: 30px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+🎣 FF Fishing Hub
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#fish">Fish Guide</a>
+    <a href="#tips">Tips</a>
+    <a href="#rewards">Rewards</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Catch Rare Fish in FF!</h1>
+    <p>Discover fishing locations, rare catches, and secret rewards.</p>
+    <button class="btn" onclick="showMessage()">Start Fishing</button>
+</section>
+
+<section class="section" id="fish">
+    <h2>🐟 Fish Guide</h2>
+    <div class="fish-card">
+        <h3>Golden Carp</h3>
+        <p>Rare | High Reward</p>
+    </div>
+    <div class="fish-card">
+        <h3>Silver Tuna</h3>
+        <p>Uncommon | Medium Reward</p>
+    </div>
+    <div class="fish-card">
+        <h3>Shadow Catfish</h3>
+        <p>Epic | Huge Reward</p>
+    </div>
+</section>
+
+<section class="section" id="tips">
+    <h2>🎯 Fishing Tips</h2>
+    <p>• Fish during event hours for better rewards.</p>
+    <p>• Upgrade your rod for rare fish chances.</p>
+    <p>• Watch for splash indicators for epic fish.</p>
+</section>
+
+<section class="section" id="rewards">
+    <h2>🏆 Rewards</h2>
+    <p>Earn coins, skins, and exclusive FF items by fishing!</p>
+</section>
+
+<footer>
+© 2026 FF Fishing Hub | Fan Made Website
+</footer>
+
+<script>
+function showMessage() {
+    alert("Get ready to catch a legendary fish! 🎣");
+}
+</script>
+
+</body>
+</html>
